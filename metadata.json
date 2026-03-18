@@ -1,0 +1,5 @@
+{
+  "name": "Simple Kakeibo - 簡易家計簿",
+  "description": "予算から支出を引いていく、電卓入力式のシンプルな家計簿アプリです。",
+  "requestFramePermissions": []
+}
